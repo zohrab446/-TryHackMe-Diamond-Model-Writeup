@@ -1,0 +1,1 @@
+# -TryHackMe-Diamond-Model-Writeup
